@@ -1,0 +1,152 @@
+/* =========================================
+   Web de Digitalització · estils.css
+   ========================================= */
+
+:root {
+    --primari: #2e9e6b;      /* verd */
+    --secundari: #1f5fbf;    /* blau */
+    --text: #1f2933;
+    --text-suau: #52606d;
+    --fons: #f7f9fb;
+    --blanc: #ffffff;
+    --gris: #d9e2ec;
+    --radi: 10px;
+}
+
+html {
+    font-size: 16px;
+    box-sizing: border-box;
+}
+
+*,
+*::before,
+*::after {
+    box-sizing: inherit;
+}
+
+body {
+    font-family: 'Roboto', Arial, sans-serif;
+    line-height: 1.6;
+    color: var(--text);
+    background-color: var(--fons);
+}
+
+/* Utilitats */
+.contenidor {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 0 1.25rem;
+}
+
+.bg-primari {
+    background-color: var(--primari);
+}
+
+/* Capçalera */
+header {
+    background-color: var(--blanc);
+}
+
+.titol {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 2rem 1.25rem 1.5rem;
+    font-size: 2.2rem;
+    line-height: 1.2;
+    color: var(--secundari);
+}
+
+.titol span {
+    display: block;
+    font-size: 1.1rem;
+    font-weight: 400;
+    color: var(--primari);
+    margin-top: .25rem;
+}
+
+/* Navegació */
+.navegacio-principal {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .25rem;
+    padding-top: .5rem;
+    padding-bottom: .5rem;
+}
+
+.navegacio-principal a {
+    color: var(--blanc);
+    text-decoration: none;
+    font-weight: 700;
+    padding: .5rem 1rem;
+    border-radius: 6px;
+    transition: background-color .2s;
+}
+
+.navegacio-principal a:hover {
+    background-color: var(--secundari);
+}
+
+.navegacio-principal a.actiu {
+    background-color: var(--secundari);
+}
+
+/* Contingut */
+main {
+    padding-top: 2rem;
+}
+
+main section {
+    background-color: var(--blanc);
+    border: 1px solid var(--gris);
+    border-radius: var(--radi);
+    padding: 1.25rem 1.75rem;
+    margin-bottom: 1.5rem;
+}
+
+main h2 {
+    color: var(--secundari);
+    margin-top: .5rem;
+}
+
+main a {
+    color: var(--secundari);
+    font-weight: 700;
+}
+
+main a:hover {
+    color: var(--primari);
+}
+
+main li {
+    margin-bottom: .5rem;
+}
+
+main li strong {
+    color: var(--primari);
+}
+
+.en-construccio {
+    color: var(--text-suau);
+    font-style: italic;
+}
+
+footer {
+    border-top: 1px solid var(--gris);
+    margin-top: 4rem;
+    padding-top: 1rem;
+    padding-bottom: 1rem;
+    text-align: center;
+    color: var(--text-suau);
+    font-size: .9rem;
+}
+
+/* Mòbil */
+@media (max-width: 600px) {
+    .titol {
+        font-size: 1.7rem;
+    }
+
+    main section {
+        padding: 1rem 1.1rem;
+    }
+}
